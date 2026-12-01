@@ -26,9 +26,14 @@ let randomColor = () => {
 
 const getSizeBtn = document.querySelector('.gridSize');
 getSizeBtn.addEventListener('click', () => {
-    container.replaceChildren();
-    let size = prompt('New grid size (ex. 16 for 16x16):');
-    createGrid(size);
+    let size = prompt('New grid size: (max 100');
+    let sizeNum = Number(size);
+    if (sizeNum <= 100) {
+        container.replaceChildren();
+        createGrid(size);
+    } else {
+        alert('Please only enter valid numbers.');
+    }
 });
 
 createGrid(16);
