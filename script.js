@@ -5,6 +5,9 @@ let createGrid = (size) => {
     for (i = 0; i < totalSqrs; i++) {
         let newSquare = document.createElement('div');
         newSquare.classList.add('gridSquare');
+        newSquare.addEventListener('mouseenter', () => {
+            newSquare.style.backgroundColor = randomColor();
+        });
         container.appendChild(newSquare);
     };
     const squares = document.querySelectorAll('.gridSquare');
@@ -12,6 +15,13 @@ let createGrid = (size) => {
     squares.forEach(sqr => {
         sqr.style.width = `${sqrSize}vw`;
     });
+};
+
+let randomColor = () => {
+    const r = Math.floor(Math.random() * 256);
+    const g = Math.floor(Math.random() * 256);
+    const b = Math.floor(Math.random() * 256);
+    return `rgb(${r},${g},${b})`;
 };
 
 createGrid(16);
