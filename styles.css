@@ -1,3 +1,16 @@
 * {
-    margin: 0 auto;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    display: flex;
+    flex-flow: row wrap;
+    width: 100vw;
+    aspect-ratio: 1 / 1;
+}
+
+.gridSquare {
+    border: 1px solid black;
+    aspect-ratio: 1;
 }
