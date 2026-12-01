@@ -24,4 +24,11 @@ let randomColor = () => {
     return `rgb(${r},${g},${b})`;
 };
 
+const getSizeBtn = document.querySelector('.gridSize');
+getSizeBtn.addEventListener('click', () => {
+    container.replaceChildren();
+    let size = prompt('New grid size (ex. 16 for 16x16):');
+    createGrid(size);
+});
+
 createGrid(16);
