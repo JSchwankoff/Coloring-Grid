@@ -26,7 +26,7 @@ let randomColor = () => {
 
 const getSizeBtn = document.querySelector('.gridSize');
 getSizeBtn.addEventListener('click', () => {
-    let size = prompt('New grid size: (max 100');
+    let size = prompt('New grid size: (max 100)');
     let sizeNum = Number(size);
     if (sizeNum <= 100) {
         container.replaceChildren();
